@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin – QCM Generator</title>
+
+<style>
+
+/* =========================================================
+   DESIGN SYSTEM MODERNE
+========================================================= */
+
+:root{
+--primary:#2563eb;
+--dark:#0f172a;
+--bg:#f4f6fb;
+--card:white;
+--radius:18px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI", Arial;
+}
+
+body{
+background:var(--bg);
+padding:40px;
+}
+
+/* ================= HEADER ================= */
+
+header{
+margin-bottom:40px;
+}
+
+header h1{
+color:var(--primary);
+}
+
+/* ================= FORM ================= */
+
+.container{
+background:var(--card);
+padding:30px;
+border-radius:var(--radius);
+box-shadow:0 15px 40px rgba(0,0,0,0.05);
+max-width:1100px;
+margin:auto;
+}
+
+input, textarea, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+textarea{
+resize:none;
+height:70px;
+}
+
+/* ================= BUTTON ================= */
+
+button{
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background:var(--primary);
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+.delete-btn{
+background:#dc2626;
+}
+
+/* ================= QUESTION CARD ================= */
+
+.question-card{
+background:#f1f5f9;
+padding:20px;
+border-radius:15px;
+margin-top:15px;
+}
+
+.question-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+}
+
+.option-list{
+margin-top:10px;
+}
+
+.option-item{
+display:flex;
+align-items:center;
+gap:10px;
+margin:5px 0;
+}
+
+hr{
+margin:30px 0;
+opacity:0.3;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ Admin QCM Generator – Pharmacologie</h1>
+<p>Crée plusieurs QCM et exporte en JSON</p>
+</header>
+
+<div class="container">
+
+<h2>📦 Création du QCM</h2>
+
+<label>Nom du fichier (ex: 1 ou 2 ou cardio)</label>
+<input type="text" id="fileName" placeholder="Nom du fichier">
+
+<hr>
+
+<h3>➕ Ajouter une Question</h3>
+
+<textarea id="questionText" placeholder="Écris ta question"></textarea>
+
+<select id="questionType">
+<option value="single">Réponse Unique</option>
+<option value="multiple">Réponses Multiples</option>
+</select>
+
+<div id="optionsContainer"></div>
+
+<button onclick="addOption()">➕ Ajouter Option</button>
+<button onclick="addQuestion()">💾 Ajouter Question</button>
+
+<hr>
+
+<h3>📚 Questions Ajoutées</h3>
+<div id="questionList"></div>
+
+<hr>
+
+<button onclick="exportJSON()">🚀 Exporter JSON</button>
+
+</div>
+
+<script>
+
+/* =========================================================
+   DATA STORAGE
+========================================================= */
+
+let questions = [];
+let optionsCount = 0;
+
+/* =========================================================
+   ADD OPTION FIELD
+========================================================= */
+
+function addOption(){
+
+const container = document.getElementById("optionsContainer");
+
+const div = document.createElement("div");
+div.className = "option-item";
+
+div.innerHTML = `
+<input type="text" placeholder="Texte option">
+<input type="checkbox">
+<span>Correct</span>
+`;
+
+container.appendChild(div);
+optionsCount++;
+
+}
+
+/* =========================================================
+   ADD QUESTION
+========================================================= */
+
+function addQuestion(){
+
+let text = document.getElementById("questionText").value;
+let type = document.getElementById("questionType").value;
+
+let optionElements = document.querySelectorAll("#optionsContainer .option-item");
+
+let options = [];
+let correct = [];
+
+optionElements.forEach((opt,index)=>{
+
+let inputText = opt.querySelector("input[type='text']").value;
+let checkbox = opt.querySelector("input[type='checkbox']");
+
+if(inputText.trim() !== ""){
+options.push(inputText);
+}
+
+if(checkbox.checked){
+correct.push(options.length - 1);
+}
+
+});
+
+if(text.trim() === "" || options.length === 0){
+alert("Question ou options manquantes !");
+return;
+}
+
+questions.push({
+question:text,
+options:options,
+correct:correct,
+multiple: type === "multiple"
+});
+
+renderQuestionList();
+
+document.getElementById("questionText").value="";
+document.getElementById("optionsContainer").innerHTML="";
+}
+
+/* =========================================================
+   SHOW QUESTION LIST
+========================================================= */
+
+function renderQuestionList(){
+
+let list = document.getElementById("questionList");
+list.innerHTML="";
+
+questions.forEach((q,index)=>{
+
+let div = document.createElement("div");
+div.className="question-card";
+
+div.innerHTML = `
+<div class="question-header">
+<strong>Q${index+1}</strong>
+<button class="delete-btn" onclick="deleteQuestion(${index})">
+🗑 Supprimer
+</button>
+</div>
+
+<p>${q.question}</p>
+`;
+
+list.appendChild(div);
+
+});
+
+}
+
+/* =========================================================
+   DELETE QUESTION
+========================================================= */
+
+function deleteQuestion(index){
+questions.splice(index,1);
+renderQuestionList();
+}
+
+/* =========================================================
+   EXPORT JSON
+========================================================= */
+
+function exportJSON(){
+
+let fileName = document.getElementById("fileName").value;
+
+if(fileName.trim()===""){
+alert("Donne un nom au fichier !");
+return;
+}
+
+if(questions.length === 0){
+alert("Ajoute au moins une question !");
+return;
+}
+
+let dataStr = "data:text/json;charset=utf-8,"
++ encodeURIComponent(JSON.stringify(questions,null,2));
+
+let downloadAnchor = document.createElement("a");
+downloadAnchor.setAttribute("href",dataStr);
+downloadAnchor.setAttribute("download",fileName+".json");
+
+document.body.appendChild(downloadAnchor);
+downloadAnchor.click();
+downloadAnchor.remove();
+
+alert("✅ JSON généré avec succès !");
+}
+
+</script>
+
+</body>
+</html>

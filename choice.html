@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TerapiaLearn – Choix</title>
+
+<style>
+
+/* ================= GLOBAL ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: "Segoe UI", sans-serif;
+background: linear-gradient(135deg,#1e3a8a,#2563eb,#3b82f6);
+min-height:100vh;
+color:white;
+overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+cursor:pointer;
+text-decoration:none;
+color:white;
+letter-spacing:1px;
+transition:0.3s;
+}
+
+.logo:hover{
+opacity:0.8;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+text-align:center;
+padding:60px 10%;
+animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+font-weight:700;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.9;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* ================= CONTAINER ================= */
+
+.main{
+display:flex;
+justify-content:center;
+gap:60px;
+padding:80px 10%;
+flex-wrap:wrap;
+}
+
+/* ================= CARD ================= */
+
+.card{
+width:350px;
+padding:50px 40px;
+border-radius:30px;
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(15px);
+box-shadow:0 20px 50px rgba(0,0,0,0.2);
+cursor:pointer;
+transition:0.4s;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-15px) scale(1.03);
+box-shadow:0 30px 70px rgba(0,0,0,0.4);
+}
+
+/* Glow effect */
+.card::before{
+content:"";
+position:absolute;
+width:150%;
+height:150%;
+background: radial-gradient(circle,rgba(255,255,255,0.3),transparent 60%);
+top:-50%;
+left:-50%;
+transform:rotate(25deg);
+opacity:0;
+transition:0.6s;
+}
+
+.card:hover::before{
+opacity:1;
+}
+
+/* Card Content */
+
+.card-icon{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.card h2{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.card p{
+font-size:16px;
+line-height:1.6;
+opacity:0.95;
+margin-bottom:25px;
+}
+
+.card ul{
+text-align:left;
+font-size:14px;
+opacity:0.9;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+.card button{
+padding:12px 25px;
+border:none;
+border-radius:50px;
+background:white;
+color:#1e3a8a;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card button:hover{
+background:#f1f5f9;
+transform:scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+text-align:center;
+padding:40px;
+font-size:14px;
+opacity:0.8;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:36px;
+}
+
+.main{
+gap:40px;
+}
+
+.card{
+width:100%;
+max-width:400px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<a href="index.html" class="logo">TerapiaLearn</a>
+</div>
+
+<div class="hero">
+<h1>Choisissez votre expérience d'apprentissage</h1>
+<p>
+Sur TerapiaLearn, vous avez le choix entre consulter les cours officiels
+mis à disposition par vos enseignants ou tester vos connaissances à travers
+des QCM interactifs conçus pour renforcer votre compréhension.
+</p>
+</div>
+
+<div class="main">
+
+<!-- CARD COURS -->
+
+<div class="card" onclick="window.location.href='lessons.html'">
+
+<div class="card-icon">📘</div>
+
+<h2>Espace Cours</h2>
+
+<p>
+Accédez directement aux fichiers PDF officiels fournis par les enseignants.
+Tous les documents sont organisés par module pour faciliter votre étude.
+</p>
+
+<ul>
+<li>✔ Documents officiels des professeurs</li>
+<li>✔ Organisation par module</li>
+<li>✔ Téléchargement rapide</li>
+<li>✔ Consultation claire et structurée</li>
+</ul>
+
+<button>Accéder aux cours</button>
+
+</div>
+
+<!-- CARD QUIZ -->
+
+<div class="card" onclick="window.location.href='quiz.html'">
+
+<div class="card-icon">📝</div>
+
+<h2>Espace QCM</h2>
+
+<p>
+Mettez vos connaissances à l’épreuve avec des questionnaires interactifs.
+Idéal pour réviser efficacement et identifier vos points faibles.
+</p>
+<ul>
+<li>✔ Questions ciblées</li>
+<li>✔ Correction instantanée</li>
+<li>✔ Score automatique</li>
+<li>✔ Révision active</li>
+</ul>
+
+<button>Commencer le quiz</button>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 TerapiaLearn – Plateforme académique
+</div>
+
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cours de Medecine 3ème année Batna – Modules</title>
+
+<style>
+
+/* =====================================================
+   📘 TERAPIALEARN – LESSONS SYSTEM FINAL VERSION
+===================================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:system-ui,sans-serif;
+background:#f1f5f9;
+padding:60px 8%;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+text-align:center;
+margin-bottom:60px;
+}
+
+.header h1{
+color:#1e3a8a;
+font-size:32px;
+}
+
+.header p{
+color:#555;
+margin-top:10px;
+}
+
+/* ================= MODULE ================= */
+
+.module{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+margin-bottom:30px;
+transition:0.3s ease;
+cursor:pointer;
+}
+
+.module:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+.module-title{
+font-size:20px;
+font-weight:bold;
+color:#2563eb;
+}
+
+/* ================= LESSON LIST ================= */
+
+.lessons{
+display:none;
+margin-top:20px;
+animation:fade 0.4s ease;
+}
+
+/* ================= LESSON CARD ================= */
+
+.lesson-card{
+background:#f8fafc;
+padding:18px;
+border-radius:15px;
+margin-bottom:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+transition:0.3s;
+}
+
+.lesson-card:hover{
+background:#e2e8f0;
+transform:translateX(8px);
+}
+
+.lesson-card h4{
+font-size:15px;
+color:#0f172a;
+}
+
+.lesson-card button{
+padding:8px 18px;
+border:none;
+border-radius:20px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+font-size:13px;
+transition:0.3s;
+}
+
+.lesson-card button:hover{
+background:#1e40af;
+transform:scale(1.05);
+}
+
+/* ================= BACK ================= */
+
+.back{
+text-align:center;
+margin-top:70px;
+}
+
+.back button{
+padding:12px 30px;
+border:none;
+border-radius:50px;
+background:#ef4444;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.back button:hover{
+background:#b91c1c;
+transform:scale(1.05);
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fade{
+from{opacity:0;transform:translateY(10px);}
+to{opacity:1;transform:translateY(0);}
+}
+.logo{
+height: 100px;;
+cursor:pointer;
+margin-bottom:15px;
+}
+</style>
+
+</head>
+<body>
+.<div class="header">
+
+<a href="index.html">
+    <img src="logo.png" class="logo">
+</a>
+
+<h1>UEI 3</h1>
+<p>Modules & Liste des Cours</p>
+
+</div>
+
+<!-- ================================================= -->
+<!-- ================= MODULE PHARMACO =============== -->
+<!-- ================================================= -->
+
+<div class="module" onclick="toggle('pharma')">
+<div class="module-title">
+Pharmacologie
+</div>
+
+<div class="lessons" id="pharma">
+
+<div class="lesson-card">
+<h4>Introduction à la pharmacologie</h4>
+<button onclick="openLesson(event,'pharma1')">Ouvrir</button>
+</div>
+
+<div class="lesson-card">
+<h4>Pharmacocinétique</h4>
+<button onclick="openLesson(event,'pharma2')">Ouvrir</button>
+</div>
+
+<div class="lesson-card">
+<h4>Pharmacodynamique</h4>
+<button onclick="openLesson(event,'pharma3')">Ouvrir</button>
+</div>
+
+</div>
+</div>
+
+<!-- ================================================= -->
+<!-- ================= MODULE MICRO ================== -->
+<!-- ================================================= -->
+
+<div class="module" onclick="toggle('micro')">
+<div class="module-title">
+Microbiologie
+</div>
+
+<div class="lessons" id="micro">
+
+<div class="lesson-card">
+<h4>Bactériologie générale</h4>
+<button onclick="openLesson(event,'micro1')">Ouvrir</button>
+</div>
+
+<div class="lesson-card">
+<h4>Virus & Infection</h4>
+<button onclick="openLesson(event,'micro2')">Ouvrir</button>
+</div>
+
+</div>
+</div>
+
+<!-- ================================================= -->
+<!-- ================= MODULE PARASITO =============== -->
+<!-- ================================================= -->
+
+<div class="module" onclick="toggle('para')">
+<div class="module-title">
+Parasitologie
+</div>
+
+<div class="lessons" id="para">
+
+<div class="lesson-card">
+<h4>Parasites intestinaux</h4>
+<button onclick="openLesson(event,'para1')">Ouvrir</button>
+</div>
+<div class="lesson-card">
+<h4>Parasites sanguins</h4>
+<button onclick="openLesson(event,'para2')">Ouvrir</button>
+</div>
+
+</div>
+</div>
+
+<!-- ================================================= -->
+<!-- ================= MODULE ENDO =================== -->
+<!-- ================================================= -->
+
+<div class="module" onclick="toggle('endo')">
+<div class="module-title">
+Appareil endocrinien – Uro – Reproducteur
+</div>
+
+<div class="lessons" id="endo">
+
+<div class="lesson-card">
+<h4>semiologie genital FEMININ</h4>
+<button onclick="window.open('pdf/SEMIO GENITAL.pdf','_blank')">
+Ouvrir
+</button>
+</div>
+
+<div class="lesson-card">
+<h4>semiologie du sein</h4>
+<button onclick="window.open('pdf/SEMIO SEIN.pdf','_blank')">
+Ouvrir
+</button>
+</div>
+
+</div>
+</div>
+
+<!-- ================= BACK ================= -->
+
+<div class="back">
+<button onclick="window.location.href='choice.html'">
+⬅ Retour
+</button>
+</div>
+
+<script>
+
+/* ================= TOGGLE MODULE ================= */
+
+function toggle(id){
+
+let section = document.getElementById(id);
+
+if(section.style.display === "block"){
+section.style.display = "none";
+}
+else{
+section.style.display = "block";
+}
+
+}
+
+/* ================= OPEN LESSON ================= */
+
+function openLesson(event,id){
+
+event.stopPropagation();
+
+window.location.href = "lesson.html?lesson="+id;
+
+}
+
+</script>
+
+</body>
+</html>

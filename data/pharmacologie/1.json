@@ -1,0 +1,258 @@
+[
+  {
+    "question": "2025 \nParmi les problèmes que pose la voie orale pour les médicaments on cite : ",
+    "options": [
+      "a) L'activation par le foie de certains médicaments  ",
+      "b) Certains médicaments peuvent être détruits par l'acidité gastrique",
+      "c) La nécessité d'utiliser de faibles doses pour tous les médicaments   ",
+      "d) L'impossibilité de l'utiliser chez les enfants "
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": false
+  },
+  {
+    "question": "2025\nLa résorption par voie digestive peut être limitée par",
+    "options": [
+      "a) La modification du transit intestinal   ",
+      "b) Les interactions médicamenteuses   ",
+      "c) L'action de la glycoprotéine P   ",
+      "d) L'effet du premier passage hépatique"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2025\nParmi ces voies d'administration, la ou lesquelles peuvent servir à administrer un \naérosol?  ",
+    "options": [
+      "a) Intraveineuse ",
+      "b) Pulmonaire  ",
+      "c) Rectale ",
+      "d) Percutanée"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2024 \nParmi les problèmes que pose la voie orale pour les médicaments on cite :  ",
+    "options": [
+      "a) L'interaction avec certains aliments  ",
+      "b) La nécessité d'utiliser de faibles doses pour tous les médicaments",
+      "c) L'impossibilité de l'utiliser chez les enfants ",
+      "d) Certains médicaments peuvent être détruits par l'acidité gastrique "
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2024\nParmi ces voies d'administration, laquelle peuvent servir à administrer un aérosol ? ",
+    "options": [
+      "a) Orale",
+      "b) Pulmonaire",
+      "c) Intra veineuse ",
+      "d) Intra artérielle"
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2024\nQuelle est l'avantage de la voie transdermique par rapport à la voie sous cutanée ? ",
+    "options": [
+      "a) Elle permet l'injection de produits huileux   ",
+      "b) Elle est moins irritante",
+      "c) Elle peut se faire chez un sujet inconscient ",
+      "d) Elle permet une utilisation locale et limitée à une zone "
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2023 \nQuel type de médicament ne peut pas être administré par voie orale :  ",
+    "options": [
+      "a) Les médicament très peu métabolisés par le foie ",
+      "b) Les médicament acides faibles",
+      "c) Les médicament nécessitant une administration en continu",
+      "d) Les Hormones "
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2023\nParmi ces voies d'administration, laquelle peut servir à administrer une suspension ?",
+    "options": [
+      "a) Intraveineuse   ",
+      "b) Intra-cardiaque   ",
+      "c) Intra-artérielle  ",
+      "d) Intramusculaire"
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2022 \nChoisissez la bonne réponse ",
+    "options": [
+      "A) Les voies d'administration des médicaments ont un effet direct sur la biodisponibilité  des médicaments.   ",
+      "B) Une substance huileuse peut être administrée dans la veine profonde et en intra  musculaire",
+      "C) L'administration des médicaments par voie intraveineuse présente un faible risque de  métabolisme pulmonaire et hépatique.   ",
+      "D) La voie sous cutanée consiste à administrer le médicament dans tissus conjonctif de la  peau à l'aide d'une aiguille à un l'angle d'environ 10-30°.  "
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2022\nChoisissez la bonne réponse",
+    "options": [
+      "A) La rachianesthésie consiste à faire une injection, par le biais d'une aiguille fine, en bas  du dos en L4-L5, dans l'espace où se trouve le LCR.  ",
+      "B) L'injection intra-thécale consiste à injecter le médicament entre la pie mère et la dure  mère",
+      "C) La zone sublinguale est richement vascularisée ce qui entraine un délai d'action rapide et  un faible effet de premier passage hépatique. ",
+      "D) La voie rectale évite l'EPH.  "
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2022\nChoisissez la bonne réponse",
+    "options": [
+      "A) La forme comprimé gastro-résistant est utilisée pour éviter la destruction du PA par le suc  gastrique et qui peut être utilisée comme comprimé écrasé dans une sonde gastrique.  ",
+      "B) Le sirop comprend les solutions buvables et les suspensions buvables.  ",
+      "C) L'émulsion buvable est un mélange de 2 liquides miscibles (type huile/eau) dont l'un est  f inement divisé en gouttelettes dans l'autre.   ",
+      "D) Les collyres sont des préparations liquides destinées au traitement des affections de  l'œil dont le PA est absorbé au niveau de la cornée et /ou la conjonctive. "
+    ],
+    "correct": [
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2021 \nLa résorption par voie digestive peut être entravée par : ",
+    "options": [
+      "A) La modification du transit intestinal.   ",
+      "B) L'action de la glycoprotéine P.   ",
+      "C) Les variations du débit régional.   ",
+      "D) La variation de l'état d'ionisation des molécules. "
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2021\nDans le plasma, la forme libre du médicament : ",
+    "options": [
+      "A) Représente une forme de stockage.   ",
+      "B) Est une forme inerte.  ",
+      "C) Est en équilibre avec sa forme liée.",
+      "D) Est la seule forme qui ne peut pas être éliminée."
+    ],
+    "correct": [
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2021\nUne forme galénique : ",
+    "options": [
+      "A) Est le synonyme d'une voie d'administration de médicament. ",
+      "B) Correspond au principe actif uniquement.",
+      "C) Correspond à l'aspect physique final du médicament utilisé chez le patient. ",
+      "D) Correspond au principe actif + excipients. "
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2020 \nParmi les problèmes que pose la voie orale pour les médicaments on cite :",
+    "options": [
+      "A) La dissolution par l'acidité du milieu gastrique.   ",
+      "B) Le vidange gastrique tend à retarder l'effet du médicament",
+      "C) Les enzymes de la muqueuse intestinale peuvent dégrader certains médicaments.   ",
+      "D) L'activation par le foie de certains médicaments. "
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2020\nParmi ces voies d'administration, là ou lesquelles peuvent servir à administrer une \nsuspension ? ",
+    "options": [
+      "A) Percutanée.   ",
+      "B) Sous-cutanée.  ",
+      "C) Intra cardiaque.  ",
+      "D) Intramusculaire.  "
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2020\nParmi les inconvénients de la voie intraveineuse on peut citer :",
+    "options": [
+      "A) La marge d'erreur est faible.  ",
+      "B) Elle a un effet de premier passage très important.   ",
+      "C) Le risque d'interactions médicamenteuses est élevé.  ",
+      "D) Elle est une voie inutile en cas d'urgence.  "
+    ],
+    "correct": [
+      0
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2020\nQuel(s) médicament(s) ne peuvent pas être administrés par voie orale :  ",
+    "options": [
+      "A) Les polypeptides.   ",
+      "B) Les hormones.   ",
+      "C) Les médicaments nécessitant une administration en continu. ",
+      "D) Les médicaments très peu métabolisés par le foie.  "
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "multiple": true
+  },
+  {
+    "question": "2020\n Sous le terme de générique on désigne : ",
+    "options": [
+      "A) Un médicament nouvellement inventé. ",
+      "B) Une copie du Princeps dont le brevet a expiré.   ",
+      "C) Un médicament obtenu par génie génétique",
+      "D) Une préparation magistrale. "
+    ],
+    "correct": [
+      1
+    ],
+    "multiple": true
+  }
+]
